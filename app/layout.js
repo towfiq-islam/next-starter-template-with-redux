@@ -1,7 +1,7 @@
-import ReduxProvider from "@/provider/ReduxProvider";
 import "./globals.css";
+import ReduxProvider from "@/provider/ReduxProvider";
 import { DM_Sans } from "next/font/google";
-import { ToastContainer } from "react-toastify";
+import ToastProvider from "@/provider/ToastProvider";
 
 // Fonts
 const dmSans = DM_Sans({
@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${dmSans.variable} antialiased`}>
       <body>
         <ReduxProvider>
-          <ToastContainer autoClose={2000} pauseOnHover={false} />
+          <ToastProvider />
           {children}
         </ReduxProvider>
       </body>
